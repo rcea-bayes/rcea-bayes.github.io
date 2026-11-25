@@ -173,6 +173,7 @@ h3 { margin: 30px 0 8px; font-size: 1.08rem; color: var(--dark); }
 .committee li { padding: 7px 0; border-bottom: 1px dashed #dde3e0; font-weight: 600; }
 .committee li:last-child { border-bottom: 0; }
 .committee li span { display: block; font-weight: 400; font-size: 0.9rem; color: var(--grey-text); }
+.committee li.tba { font-weight: 400; color: var(--grey-text); }
 
 /* footer */
 .site-footer { background: var(--green); color: rgba(255, 255, 255, 0.85); padding: 40px 0 34px; font-size: 0.93rem; }

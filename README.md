@@ -27,8 +27,9 @@ Every placeholder is wrapped in `class="tbd"` and shows with a yellow background
 - welcome drinks (yes or no)
 - hotel block
 - further local organizers
-- Claudio Morana's affiliation
 - legal notice (Impressum)
+
+The scientific committee and the conference chairs say "To be announced" (class `tba`, grey, not yellow) until the names are settled.
 
 The keynote card shows initials instead of a photo. A photo can go in once Christiane has agreed to it.
 
