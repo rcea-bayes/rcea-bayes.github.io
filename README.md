@@ -23,8 +23,6 @@ A static one-page site for GitHub Pages: plain HTML, CSS and a little JavaScript
 Every placeholder is wrapped in `class="tbd"` and shows with a yellow background. Before going live, run `grep -n tbd index.html` and fill in or remove each one:
 
 - workshop email address (call for papers, contact)
-- venue room and address
-- welcome drinks (yes or no)
 - hotel block
 - legal notice (Impressum)
 
