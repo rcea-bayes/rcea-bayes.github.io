@@ -26,10 +26,9 @@ Every placeholder is wrapped in `class="tbd"` and shows with a yellow background
 - venue room and address
 - welcome drinks (yes or no)
 - hotel block
-- further local organizers
 - legal notice (Impressum)
 
-The scientific committee and the conference chairs say "To be announced" (class `tba`, grey, not yellow) until the names are settled.
+The organizing committee follows the RCEA's own calls: one committee, with the workshop chair, the local organizers and further members. The further members say "To be announced" (class `tba`, grey, not yellow) until the names are settled.
 
 The keynote card shows initials instead of a photo. A photo can go in once Christiane has agreed to it.
 
