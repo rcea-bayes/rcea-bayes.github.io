@@ -25,7 +25,7 @@ Every placeholder is wrapped in `class="tbd"` and shows with a yellow background
 - hotel block
 - legal notice (Impressum)
 
-The organizing committee follows the RCEA's own calls: one committee, with the workshop chair, the local organizers and further members. The further members say "To be announced" (class `tba`, grey, not yellow) until the names are settled.
+The organizing committee follows the RCEA's own calls: one committee, with the workshop chair and the local organizers (no further members, decided 14 Dec 2026).
 
 The keynote photo (`assets/img/keynote-baumeister.jpg`, 480 x 480) is cropped from the portrait on Christiane's own website (photo by Leah Ingle, University of Notre Dame); the credit shows on hover.
 
