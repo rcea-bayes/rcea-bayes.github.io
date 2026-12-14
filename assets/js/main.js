@@ -9,7 +9,7 @@ var TIMELINE = {
   submission: {
     opens:  '2027-01-07T00:00:00+01:00',
     closes: '2027-03-15T23:59:59+01:00',
-    href:   '',   // e.g. 'mailto:rcea2027@plus.ac.at?subject=Submission%20RCEA%20BEW%202027'
+    href:   'mailto:rcea-bayes@plus.ac.at?subject=Submission',
     before: 'Submissions open on 7 January 2027',
     open:   'Submit your paper by email',
     after:  'Submissions are closed',
