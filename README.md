@@ -25,7 +25,7 @@ Every placeholder is wrapped in `class="tbd"` and shows with a yellow background
 - hotel block
 - legal notice (Impressum)
 
-The organizing committee follows the RCEA's own calls: one committee, with the workshop chair and the local organizers (no further members, decided 14 Dec 2026).
+The organizing committee follows the RCEA's own calls: a scientific committee (the RCEA's usual members Jensen, Kaufmann, Koop, Leon Gonzalez, Maheu and Strachan, plus Hauzenberger and Huber) and the local organizers. No chair (Roberto, 19 Dec 2026).
 
 The keynote photo (`assets/img/keynote-baumeister.jpg`, 480 x 480) is cropped from the portrait on Christiane's own website (photo by Leah Ingle, University of Notre Dame); the credit shows on hover.
 
