@@ -146,7 +146,7 @@ h3 { margin: 30px 0 8px; font-size: 1.08rem; color: var(--dark); }
 .fee-table thead th {
   font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--grey-text); border-bottom: 2px solid var(--green);
 }
-.fee-table td:last-child { font-weight: 700; color: var(--green); white-space: nowrap; }
+.fee-table td:not(:first-child) { font-weight: 700; color: var(--green); white-space: nowrap; }
 
 /* program timeline */
 .timeline { list-style: none; margin: 18px 0 0; padding: 0; border-left: 2px solid #cfd5d2; }

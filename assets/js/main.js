@@ -17,7 +17,7 @@ var TIMELINE = {
   },
   registration: {
     opens:  '2027-04-19T00:00:00+02:00',
-    closes: '2027-05-07T23:59:59+02:00',
+    closes: '2027-05-24T23:59:59+02:00',
     href:   '',   // link to the event in "PLUS Veranstaltungen"
     before: 'Registration opens on 19 April 2027',
     open:   'Register now',
