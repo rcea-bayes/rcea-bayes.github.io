@@ -22,7 +22,7 @@ A static one-page site for GitHub Pages: plain HTML, CSS and a little JavaScript
 
 Every placeholder is wrapped in `class="tbd"` and shows with a yellow background. Before going live, run `grep -n tbd index.html` and fill in or remove each one:
 
-- hotel block
+- hotel block: prices, booking address and release date of Haus St. Benedikt, once Carmen has the answer (after 11 Jan 2027; not marked with `tbd`)
 - legal notice (Impressum)
 
 The organizing committee follows the RCEA's own calls: a scientific committee (the RCEA's usual members Jensen, Kaufmann, Koop, Leon Gonzalez, Maheu and Strachan, plus Hauzenberger and Huber) and the local organizers. No chair (Roberto, 19 Dec 2026).
