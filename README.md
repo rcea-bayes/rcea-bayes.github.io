@@ -31,7 +31,7 @@ The keynote photo (`assets/img/keynote-baumeister.jpg`, 480 x 480) is cropped fr
 
 ## Buttons that follow the timeline
 
-The block `TIMELINE` at the top of `assets/js/main.js` holds the opening and closing times of the submission window (7 Jan – 15 Mar 2027) and the registration window (19 Apr – 24 May 2027; early fee and presenters until 7 May). The two buttons in the "Call for papers" and "Registration" sections change by themselves:
+The block `TIMELINE` at the top of `assets/js/main.js` holds the opening and closing times of the submission window (7 Jan – 15 Mar 2027) and the registration window (1 Apr – 24 May 2027; early fee and presenters until 7 May). The two buttons in the "Call for papers" and "Registration" sections change by themselves:
 
 - before a window: "opens on ..."
 - during a window: an active button, but only once its `href` is filled in (the mailto link for submissions, the PLUS Veranstaltungen link for registration)
