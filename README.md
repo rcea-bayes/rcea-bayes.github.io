@@ -15,7 +15,7 @@ A static one-page site for GitHub Pages: plain HTML, CSS and a little JavaScript
 
   Headings are green, each with a green rule underneath.
 - `assets/js/main.js`: mobile menu, highlighting of the current section in the menu, and the submission and registration buttons that follow the timeline (see below)
-- `assets/img/hero.jpg`: header photo (the view over the Salzach to the old town and the fortress, 1600×1200, from Florian; credited on the page as "© Privat"), under a green veil
+- `assets/img/hero.jpg`: header photo (the view over the Salzach to the old town and the fortress, 1600×1200, from Florian; credited on the page as "© Pascal Frank"), under a green veil
 - `assets/img/unisbg-logo-colour.png` and `unisbg-logo-white.png`: the official logo, rendered from `UNI_SBG_WBM_SafeZone_linksb_Farbe_RZ.pdf` (the file the slides use), with a small margin left around the seal. The white version is the same artwork recoloured. Do not use the old "PLUS" lion logo.
 
 ## Still to fill in
